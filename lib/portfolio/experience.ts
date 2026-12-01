@@ -17,6 +17,7 @@ const experienceByLocale: Record<Locale, ExperienceEntry[]> = {
       steps: [
         { label: 'Júnior', date: 'jul/2025' },
         { label: 'Pleno I', date: 'fev/2026' },
+        { label: 'Sênior I', date: 'dez/2026' },
       ],
       stack: ['Java 17', 'Spring Boot', 'Spring Batch', 'Angular', 'Oracle'],
     },
@@ -56,6 +57,7 @@ const experienceByLocale: Record<Locale, ExperienceEntry[]> = {
       steps: [
         { label: 'Junior', date: 'Jul 2025' },
         { label: 'Mid-level I', date: 'Feb 2026' },
+        { label: 'Senior I', date: 'Dec 2026' },
       ],
       stack: ['Java 17', 'Spring Boot', 'Spring Batch', 'Angular', 'Oracle'],
     },
