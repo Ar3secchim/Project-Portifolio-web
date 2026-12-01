@@ -51,6 +51,14 @@ describe('portfolio content', () => {
       en.map((entry) => entry.company),
     );
     expect(pt[0].company).toBe('FADESP');
+    expect(pt[0].steps?.at(-1)).toEqual({
+      label: 'Sênior I',
+      date: 'dez/2026',
+    });
+    expect(en[0].steps?.at(-1)).toEqual({
+      label: 'Senior I',
+      date: 'Dec 2026',
+    });
   });
 
   it('publishes complete metadata for every case', () => {

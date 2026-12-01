@@ -30,7 +30,7 @@ const dictionaries = {
     },
     facts: [
       ['ATUAL', 'Engenheira de Software · FADESP'],
-      ['EXPERIÊNCIA', '2+ anos'],
+      ['NÍVEL PROFISSIONAL', 'Pleno III'],
       ['FOCO', 'Backend · Plataforma'],
       ['LOCALIZAÇÃO', 'Belém, PA'],
     ],
@@ -188,7 +188,7 @@ const dictionaries = {
       description:
         'Trabalhos como desenvolvedora, do mais recente ao mais antigo. Detalhes de cada empresa ficam no LinkedIn.',
       linkedin: 'Ver no LinkedIn',
-      progression: 'Progressão',
+      progression: 'Progressão interna',
     },
     stack: {
       eyebrow: 'INVENTÁRIO / STACK',
@@ -257,7 +257,7 @@ const dictionaries = {
     },
     facts: [
       ['CURRENT', 'Software Engineer · FADESP'],
-      ['EXPERIENCE', '2+ years'],
+      ['CAREER LEVEL', 'Mid-level III'],
       ['FOCUS', 'Backend · Platform'],
       ['LOCATION', 'Belém, Brazil'],
     ],
@@ -415,7 +415,7 @@ const dictionaries = {
       description:
         'Developer roles, most recent first. Company details live on LinkedIn.',
       linkedin: 'View on LinkedIn',
-      progression: 'Progression',
+      progression: 'Internal progression',
     },
     stack: {
       eyebrow: 'INVENTORY / STACK',
